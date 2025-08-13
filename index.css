@@ -1,0 +1,111 @@
+.main-div{
+  background-image: url('image/bg1.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+}
+
+.card{
+  width: 400px;
+  color: white;
+  height: 450px;
+  background-color: transparent;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.6);
+  border-radius: 20px;
+}
+.container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-style: Arial;
+}
+.main-header{
+  display: flex;
+  justify-content: center;
+  padding: 5px;
+  font-size: 30px;
+  
+}
+.Add-button{
+  border: none;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-right: 5px;
+  margin-left: 5px;
+  border-radius: 10px;
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+ 
+}
+.Add-button:active{
+  background-color: blue;
+  box-shadow:  5px 5px 15px pink;
+  transition: all 0.3s ease-in-out;
+}
+.input{
+  margin-left: 5px;
+  border-radius: 10px;
+  background-color: transparent;
+  color: white;
+}
+.result{
+  margin: 15px 10px;
+  border: 1px solid white;
+  padding: 5px;
+  border-radius: 10px;
+
+
+}
+.result:empty{
+display: none;
+}
+
+ul li{
+  list-style: none;
+  font-size: 17px;
+  padding: 12px 5px 12px 30px;
+  user-select: none;
+  cursor: pointer;
+}
+
+span{
+  margin-right: 10px;
+}
+.delete-btn{
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  background-color: red;
+  position: absolute;
+  right: 10px;
+ 
+ 
+}
+.list-container{
+position: relative;
+height: auto;
+overflow-y: hidden;
+}
+.Check{
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  background-color: green;
+  position: absolute;
+  right: 40px;
+  margin-right: 5px;
+  position: absolute;
+}
+.Completed{
+  text-decoration: line-through;
+  color:black;
+  opacity: 0.6;
+}
+@media (max-width:320px) {
+  .card{
+    max-width: 300px;
+  }
+}
